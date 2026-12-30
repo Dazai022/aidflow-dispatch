@@ -3,7 +3,7 @@ import { Card } from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
 import { AlgorithmType } from '@/types/logistics';
-import { Play, RotateCcw, Network, Zap, GitBranch, Route, Layers } from 'lucide-react';
+import { Play, RotateCcw, Network, Zap, GitBranch, Route, Layers, type LucideIcon } from 'lucide-react';
 
 interface ControlPanelProps {
   algorithm: AlgorithmType;
@@ -14,7 +14,7 @@ interface ControlPanelProps {
   onReset: () => void;
 }
 
-const algorithms: Array<{ type: AlgorithmType; name: string; icon: any; description: string }> = [
+const algorithms: Array<{ type: AlgorithmType; name: string; icon: LucideIcon; description: string }> = [
   { 
     type: 'mst', 
     name: 'MST Backbone', 

@@ -65,7 +65,7 @@ const Index = () => {
     let algorithmResult: AlgorithmResult;
     
     switch (algorithm) {
-      case 'mst':
+      case 'mst': {
         const mst = calculateMST(depots, nodes);
         algorithmResult = {
           routes: mst,
@@ -75,6 +75,7 @@ const Index = () => {
           utilization: 0,
         };
         break;
+      }
       case 'greedy':
         algorithmResult = greedyAllocation(depots, nodes);
         break;
